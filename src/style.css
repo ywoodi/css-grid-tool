@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css?family=Shippori%20Antique:700|Shippori%20Antique:400');
+@import "./normalize.css";
+
+body {
+  font-family: 'Shippori Antique';
+  font-weight: 400;
+}
+
+h1, h2, h3, h4, h5 {
+  font-family: 'Shippori Antique';
+  font-weight: 700;
+  margin: 0;
+}
+
+html {font-size: 100%;} /* 16px */
+
+h1 {font-size: 2.489rem; /* 39.84px */}
+
+h2 {font-size: 2.074rem; /* 33.12px */}
+
+h3 {font-size: 1.728rem; /* 27.68px */}
+
+h4 {font-size: 1.440rem; /* 23.04px */}
+
+h5 {font-size: 1.200rem; /* 19.2px */}
+
+small {font-size: 0.833rem; /* 13.28px */}
+
+:root[data-theme="light"] {
+  --text: #0c0d0d;
+  --background: #f6f9f9;
+  --background-light: #eaeded;
+  --primary: #4f85bf;
+  --secondary: #a0aac0;
+  --accent: #5e618d;
+}
+:root {
+  --text: #f2f3f3;
+  --background: #060909;
+  --background-light: #121515;
+  --primary: #4076b0;
+  --secondary: #3f495f;
+  --accent: #7275a1;
+}
+
+
+:root {
+  background-color: var(--background);
+  color: var(--text);
+}
